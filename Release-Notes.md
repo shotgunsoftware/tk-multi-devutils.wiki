@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.0
+**2020-May-15**
+
+Adds support for Python 3, and other fixes and tweaks.
+
+**Details:**
+
+- Adds support to allow the app to run in Python 3.
+- Bumps the required core version to a release of core that fixes the issue with not being able to run the core update on dev descriptor configurations.
+- Adds a question box after an update to see if you would like to reload the engine so the changes take effect.
+
 # v1.0.0
 **2018-Oct-30**
 
